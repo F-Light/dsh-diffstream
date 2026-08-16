@@ -80,4 +80,4 @@ Host 端 (lib/index.js)
 
 ## License
 
-Apache-2.0
+MIT
